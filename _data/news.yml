@@ -2,6 +2,12 @@
 # `date` is free text (e.g. "Oct 2026"); `text` supports Markdown (links, **bold**).
 # Keep the `>-` after `text:` and indent the text on the next line; that way
 # colons and quotes in the text are safe.
+- date: Dec 2026
+  text: >-
+    [Breaking the Solver Bottleneck: Training Task Generators at the Learnable Frontier](https://arxiv.org/abs/2606.18284) and [Reward Model Overoptimisation in Iterated RLHF](https://arxiv.org/abs/2505.18126) accepted at **ICLR 2027**.
+- date: Dec 2026
+  text: >-
+    [This Is Your Doge, If It Please You: Exploring Deception and Robustness in Mixture of LLMs](https://arxiv.org/abs/2503.05856) accepted at **SaTML 2027** (IEEE Conference on Secure and Trustworthy Machine Learning).
 - date: Sep 2026
   text: >-
     [LLM-WikiRace](https://llmwikirace.github.io) accepted at the **NeurIPS 2026 Datasets & Benchmarks Track**.
